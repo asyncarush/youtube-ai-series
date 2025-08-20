@@ -1,0 +1,7 @@
+jupyterlab
+requests
+
+#1-Demo Simple LLM Application
+langchain-groq
+dotenv
+langchain
