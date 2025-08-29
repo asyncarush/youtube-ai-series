@@ -5,3 +5,9 @@ requests
 langchain-groq
 dotenv
 langchain
+
+langchain_community
+
+langchain_google_genai
+langchain_google_genai
+chromadb
