@@ -7,7 +7,8 @@ dotenv
 langchain
 
 langchain_community
-
+langchain_mistralai
+langchain-tavily
 langchain_google_genai
 langchain_google_genai
 chromadb

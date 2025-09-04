@@ -13,5 +13,8 @@ dependencies = [
     "langchain-community>=0.3.29",
     "langchain-google-genai>=2.1.10",
     "langchain-groq>=0.3.7",
+    "langchain-huggingface>=0.3.1",
+    "langchain-mistralai>=0.2.11",
+    "langchain-tavily>=0.2.11",
     "requests>=2.32.4",
 ]
